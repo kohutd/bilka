@@ -11,10 +11,11 @@ rm -rf будування/*
 clang -o будування/bilka.c.obj -c bilka.c
 clang -o будування/білка.ц.obj -c -x ir будування/білка.ллвмір
 
+# білка.ar
 ar rcs будування/білка.ar будування/bilka.c.obj будування/білка.ц.obj
 
-# executable
-clang -o будування/білка \
-  -fuse-ld=lld \
-  будування/білка.ar \
-  -x ir будування/початок.ллвмір
+# білка.so
+clang -o будування/білка.so -shared -fuse-ld=lld будування/білка.ar
+
+# білка executable
+clang -o будування/білка -fuse-ld=lld будування/білка.ar -x ir будування/початок.ллвмір

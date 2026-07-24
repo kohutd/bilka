@@ -12,7 +12,7 @@ clang -o будування/bilka.c.obj -c bilka.c
 clang -o будування/білка.ц.obj -c -x ir будування/білка.ллвмір
 
 # білка.ar
-ar rcs будування/білка.ar будування/bilka.c.obj будування/білка.ц.obj
+llvm-ar rcs будування/білка.ar будування/bilka.c.obj будування/білка.ц.obj
 
 # білка.so
 clang -o будування/білка.so -shared -fuse-ld=lld будування/білка.ar

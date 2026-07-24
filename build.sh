@@ -18,4 +18,4 @@ llvm-ar rcs будування/білка.ar будування/bilka.c.obj бу
 clang -o будування/білка.so -shared -fuse-ld=lld будування/білка.ar
 
 # білка executable
-clang -o будування/білка -fuse-ld=lld будування/білка.ar -x ir будування/початок.ллвмір
+clang -o будування/білка -fuse-ld=lld будування/білка.ar main.c -x ir будування/початок.ллвмір
